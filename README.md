@@ -111,7 +111,7 @@ The project follows these major steps:
 ## 📁 Project Structure
 
 ```text
-carbon-emission-analysis/
+Carbon-Emission-Analysis/
 │
 ├── Dataset/
 │   └── global_climate_co2_anomalies.csv
