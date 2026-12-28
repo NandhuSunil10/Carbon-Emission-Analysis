@@ -117,15 +117,18 @@ carbon-emission-analysis/
 │   └── global_climate_co2_anomalies.csv
 │
 ├── PowerBI/
-│   └── Carbon_Emission_Analysis.pbix
-│
-├── Screenshots/
-│   ├── global-climate-overview.png
-│   ├── climate-impact-and-risk.png
-│   └── dashboard-3.png
+│   └── Carbon Emission Analysis.pbix
 │
 ├── Documentation/
-│   └── project-documentation.pdf
+│   ├── CARBON EMISSION ANALYSIS.pdf
+│   ├── DAX-Measures.md
+│   ├── Data-Cleaning-and-Transformation.md
+│   └── Project-Findings.md
+│
+├── Screenshots/
+│   ├── Global Climate Overview Dashboard.png
+│   ├── Climate Impact and Risk Dashboard.png
+│   └── CO2 Emission and Energy Dashboard.png
 │
 └── README.md
 ```
