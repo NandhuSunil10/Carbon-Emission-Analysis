@@ -37,7 +37,7 @@ The main objective is to transform raw climate data into meaningful insights thr
 
 **Source:** Kaggle
 
-**Dataset Link:** [[Insert Original Kaggle Dataset URL]](https://www.kaggle.com/datasets/mohankrishnathalla/global-climate-and-co-anomalies-19902024/code)
+**Dataset Link:** https://www.kaggle.com/datasets/mohankrishnathalla/global-climate-and-co-anomalies-19902024/code
 
 The dataset contains global climate-related information used to analyze carbon emissions, greenhouse gases, temperature anomalies, and other environmental indicators.
 
@@ -160,9 +160,9 @@ carbon-emission-analysis/
 
 Data Analyst Intern | Techolas, Kochi
 
-**GitHub:** [[Your GitHub Profile URL]](https://github.com/NandhuSunil10)
+**GitHub:** https://github.com/NandhuSunil10
 
-**LinkedIn:** [[Your LinkedIn Profile URL]](https://www.linkedin.com/in/nandhusunil/)
+**LinkedIn:** https://www.linkedin.com/in/nandhusunil/
 
 ---
 
